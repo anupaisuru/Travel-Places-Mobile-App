@@ -1,3 +1,4 @@
+import 'package:awsome_places/pages/bookings_page/bookings_page.dart';
 import 'package:awsome_places/pages/cultural_page.dart';
 import 'package:awsome_places/pages/landmarks_page.dart';
 import 'package:awsome_places/pages/natural_wonders.dart';
@@ -140,10 +141,18 @@ class HomePage extends StatelessWidget {
                   ],
                 ),
                 SizedBox(height: 10),
-                CategoryCard(
-                  title: "Book For A Ride Today!",
-                  cardBgColor: thirdCategoryColor,
-                  cardWidth: 400,
+                GestureDetector(
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (context) => BookingsPage()),
+                    );
+                  },
+                  child: CategoryCard(
+                    title: "Book For A Ride Today!",
+                    cardBgColor: thirdCategoryColor,
+                    cardWidth: 400,
+                  ),
                 ),
                 SizedBox(height: 10),
               ],
